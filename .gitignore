@@ -1,0 +1,25 @@
+# Dependencies
+backend/node_modules/
+frontend/node_modules/
+
+# Database
+backend/database.sqlite
+
+# Environment
+backend/.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build
+frontend/dist/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
